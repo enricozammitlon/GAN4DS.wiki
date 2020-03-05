@@ -55,3 +55,5 @@
    4. Here you can run `python3 gpu_test.py` and in the output it should say
       > Executing op MatMul in device /job:localhost/replica:0/task:0/device:GPU:0
    5. Run `python3 Gan4DS.py` to run the package
+
+[1]:http://rpm.pbone.net/index.php3/stat/3/limit/9/srodzaj/1/dl/40/search/libcuda.so.1()(64bit)/field[]/1/field[]/2
