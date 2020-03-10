@@ -51,9 +51,10 @@
 ### 5. Testing installation and cloning the repository
    1. Move to `cd /pc20xx-dataX/<your-username>/`
    2. Clone the repository via `git clone <https version of the repository>`
-   3. `cd mphys-project/Standalone`
-   4. Here you can run `python3 gpu_test.py` and in the output it should say
+   3. Switch to deploys branch for triggers to work via `git checkout deploys`
+   4. `cd mphys-project/Standalone`
+   5. Here you can run `python3 gpu_test.py` and in the output it should say
       > Executing op MatMul in device /job:localhost/replica:0/task:0/device:GPU:0
-   5. Run `python3 Gan4DS.py` to run the package
+   6. Run `python3 Gan4DS.py` to run the package
 
 [1]:http://rpm.pbone.net/index.php3/stat/3/limit/9/srodzaj/1/dl/40/search/libcuda.so.1()(64bit)/field[]/1/field[]/2
